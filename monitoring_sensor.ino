@@ -14,7 +14,7 @@ const char* ssid = "Umi Connect";
 const char* password = "umiukhuwah";
 
 // ThingSpeak
-unsigned long channelID = 1234567;
+unsigned long channelID = 3604056;
 const char* writeAPIKey = "5DM6FGIZKKVVX97E";
 
 WiFiClient client;
