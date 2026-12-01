@@ -15,7 +15,7 @@ const char* password = "umiukhuwah";
 
 // ThingSpeak
 unsigned long channelID = 1234567;
-const char* writeAPIKey = "MASUKKAN_WRITE_API_KEY";
+const char* writeAPIKey = "5DM6FGIZKKVVX97E";
 
 WiFiClient client;
 
